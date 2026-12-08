@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Spielegilde Erftstadt</title>
+
+<style>
+:root {
+    --gold: #d4af37;
+    --green: #06291e;
+    --dark: #041a14;
+    --white: #f5f0e5;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--dark);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 45px 20px;
+    background: radial-gradient(
+        ellipse at top, #164c35, #041a14
+    );
+    border-bottom: 2px solid var(--gold);
+}
+
+.logo {
+    width: 280px;
+    max-width: 90%;
+}
+
+h1, h2, h3 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 48px);
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.slogan {
+    font-size: 19px;
+    font-style: italic;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: #092d21;
+    border-bottom: 1px solid var(--gold);
+}
+
+nav a {
+    padding: 16px 20px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+h2 {
+    font-size: 32px;
+    text-align: center;
+}
+
+.welcome {
+    text-align: center;
+    max-width: 800px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #0c3024;
+    border: 1px solid #806b30;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+}
+
+.symbol {
+    font-size: 45px;
+}
+
+footer {
+    background: #03110d;
+    border-top: 1px solid var(--gold);
+    padding: 30px;
+    text-align: center;
+    color: var(--gold);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png"
+         class="logo"
+         alt="Logo der Spielegilde Erftstadt"
+         onerror="this.hidden=true">
+
+    <h1>SPIELEGILDE ERFTSTADT</h1>
+
+    <p class="slogan">
+        Ein Tisch. Unzählige Welten. Eine Gilde.
+    </p>
+
+    <p>Seit 2026</p>
+</header>
+
+<nav>
+    <a href="#start">Startseite</a>
+    <a href="#ueber-uns">Über uns</a>
+    <a href="#termine">Spieleabende</a>
+    <a href="#spiele">Spielesammlung</a>
+    <a href="#mitmachen">Mitmachen</a>
+</nav>
+
+<section id="start" class="welcome">
+
+    <h2>Willkommen in der Gilde!</h2>
+
+    <p>
+        Du liebst Brettspiele, Kartenspiele und
+        spannende strategische Herausforderungen?
+        Dann bist du bei uns genau richtig!
+    </p>
+
+    <p>
+        Wir bauen eine Gemeinschaft für
+        Spielebegeisterte in Erftstadt und
+        Umgebung auf.
+    </p>
+
+    <a class="button" href="#mitmachen">
+        Werde Teil der Gilde
+    </a>
+
+</section>
+
+<section id="ueber-uns">
+
+    <h2>Unsere Leidenschaft</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="symbol">🎲</div>
+            <h3>Brettspiele</h3>
+            <p>
+                Von modernen Klassikern bis
+                zu anspruchsvollen Expertenspielen.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="symbol">🃏</div>
+            <h3>Kartenspiele</h3>
+            <p>
+                Sammelkartenspiele, Magic:
+                The Gathering und vieles mehr.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="symbol">⚔️</div>
+            <h3>Strategiespiele</h3>
+            <p>
+                Taktische Herausforderungen
+                und fantastische Spielwelten.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="symbol">🤝</div>
+            <h3>Gemeinschaft</h3>
+            <p>
+                Neue Menschen kennenlernen
+                und gemeinsam Spaß haben.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="termine">
+
+    <h2>Unsere Spieleabende</h2>
+
+    <div class="card">
+        <h3>Die Gilde entsteht!</h3>
+        <p>
+            Unsere ersten Spieleabende
+            befinden sich in Planung.
+        </p>
+        <p>
+            Termine und Veranstaltungsorte
+            werden hier bekannt gegeben.
+        </p>
+    </div>
+
+</section>
+
+<section id="spiele">
+
+    <h2>Unsere Spielesammlung</h2>
+
+    <div class="card">
+        <p>
+            Hier entsteht unser alphabetisches
+            Spieleverzeichnis mit Suchfunktion,
+            Spieleranzahl und Spieldauer.
+        </p>
+    </div>
+
+</section>
+
+<section id="mitmachen">
+
+    <h2>Werde Teil der Gilde</h2>
+
+    <div class="card">
+        <p>
+            Egal ob Anfänger, Gelegenheitsspieler
+            oder erfahrener Brettspielprofi –
+            bei uns bist du willkommen.
+        </p>
+
+        <p>
+            Unsere Kontaktmöglichkeiten
+            werden derzeit eingerichtet.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Spielegilde Erftstadt</p>
+    <p>Ein Tisch. Unzählige Welten. Eine Gilde.</p>
+    <small>Website im Aufbau</small>
+</footer>
+
+</body>
+</html>
